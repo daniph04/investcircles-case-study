@@ -1,4 +1,10 @@
-# InvestCircles
+<a href="assets/investcircles-simulator-demo.mp4"><img src="assets/banner.svg" width="100%" alt="InvestCircles: talk about investments in private groups, and choose what each group sees. Archived product case."></a>
+
+<p align="center">
+  <a href="assets/investcircles-simulator-demo.mp4"><img src="assets/btn-video.svg" height="36" alt="Watch the walkthrough"></a>
+  <a href="docs/PRODUCT_DECISIONS.md"><img src="assets/btn-docs.svg" height="36" alt="Product decisions"></a>
+  <a href="https://daniph04.github.io"><img src="assets/btn-dani.svg" height="36" alt="Ask DANI about it"></a>
+</p>
 
 **A privacy-aware portfolio product for understanding investments and sharing selected context with trusted groups.**
 
